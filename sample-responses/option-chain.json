@@ -1,0 +1,58 @@
+{
+  "_fixture_notice": "Assessment sample fixture, not live market data. Minimal representative subset of a UAT response captured 4 December 2026 at 09:32 IST: only the ATM call and put are kept. all_expiries lists only the two expiries recorded in the assessment (the original list had 18 entries). Values are raw API integers; the conversion scale was not established.",
+  "chain": {
+    "asset": "NIFTY",
+    "exchange": "NSE",
+    "expiry": "20261208",
+    "atm": 2565000,
+    "cp": 2563935,
+    "ce": [
+      {
+        "ref_id": 1873344,
+        "symbol": "NIFTY26D0825650CE",
+        "inst_id": 42747,
+        "ts": 1796356936000000000,
+        "sp": 2565000,
+        "ls": 65,
+        "ltp": 19740,
+        "ltpchg": -0.70422536,
+        "iv": 0.16078168,
+        "delta": 0.5397601,
+        "gamma": 0.0009111152,
+        "theta": -22.172594,
+        "vega": 11.007629,
+        "oi": 4576195,
+        "volume": 22998820,
+        "prev_oi": null
+      }
+    ],
+    "pe": [
+      {
+        "ref_id": 1873345,
+        "symbol": "NIFTY26D0825650PE",
+        "inst_id": 42749,
+        "ts": 1796356936000000000,
+        "sp": 2565000,
+        "ls": 65,
+        "ltp": 15930,
+        "ltpchg": -19.075438,
+        "iv": 0.16078168,
+        "delta": -0.46023992,
+        "gamma": 0.00087219046,
+        "theta": -22.172594,
+        "vega": 11.007629,
+        "oi": 5062330,
+        "volume": 21946860,
+        "prev_oi": null
+      }
+    ],
+    "all_expiries": ["20261208", "20261215"],
+    "underlying_instrument": {
+      "ref_id": 0,
+      "asset_type": "INDEX",
+      "derivative_types": ["OPT", "FUT"]
+    }
+  },
+  "exchange": "NSE",
+  "message": "option chains"
+}
